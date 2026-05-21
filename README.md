@@ -1,1 +1,5 @@
-# fashion-mnist-cnn-transfer-learning
+tensorflow>=2.13.0
+numpy>=1.24.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+scikit-learn>=1.3.0
